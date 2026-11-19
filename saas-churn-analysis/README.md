@@ -32,7 +32,7 @@ The customer and revenue datasets were used to prepare two tables for analysis:
 
 ### Raw Datasets
 
-**1. Customers** contain 10000 customer records with 6 columns:
+**1. Customers** contain 1000 customer records with 6 columns:
 
 "customer_id","signup_date","plan_type","monthly_fee","acquisition_cost","churn_date"
 
