@@ -183,34 +183,7 @@ Demand patterns within these categories may help planning of future marketing an
 Revenue remained stable throughout, with visible peaks during late December and early January.
 Examine which  channels,devices and products categories contributed most during the revenue peaks in late December and early January.
 
-## 6. Tools Used
-
-###	Python & Pandas :-
-   
-Used for data preparation, EDA and calculating key business metrics.
-Pandas are used for manipulation, aggregation, filtering, grouping and feature engineering.
-
-###	Matplotlib :-
-
- Used for create visualisations for example revenue trends, funnel analysis and revenue by hour.
-
-###	Seaborn:-
-
-Used to enhance data visualisations and improve chart understandability.
-
-###	Plotly Express:-
-
-Used to create the funnel chart for visualising user progression through the funnel.
-
-###	Tableau:-
-
-Used to build an interactive dashboard for visualising funnel performance, conversion rates, channel performance, device performance and revenue trends.
-
-###	GitHub:-
-
-Used for project documentation and portfolio presentation.
-
-## 7. Data Source
+## 6. Data Source
 
 The dataset used in this project is a synthetic e-commerce dataset containing user activity across different events of purchasing journey.
 
