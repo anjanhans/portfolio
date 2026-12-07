@@ -187,7 +187,7 @@ Examine which  channels,devices and products categories contributed most during 
 
 The dataset used in this project is a synthetic e-commerce dataset containing user activity across different events of purchasing journey.
 
-**Dataset Name:** Funnel Analysis Dataset
-**Link:** https://www.kaggle.com/datasets/dhruvkp07/funnel-analysis-dataset
+**- Dataset Name:** Funnel Analysis Dataset
+**- Link:** https://www.kaggle.com/datasets/dhruvkp07/funnel-analysis-dataset
 
 
