@@ -4,7 +4,7 @@
 
 This Project analyses an e-commerce business sales performance, product contribution, customer payment behaviour and order completion.
 
-The objective is to:
+The objective is to identify:
 
 - Where revenue is concentrated
 - Customer Payment Preference
