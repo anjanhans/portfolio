@@ -114,7 +114,7 @@ Google Ads achieved the highest conversion rate of ~ 10.63% followed by Social M
 
 <img width="273" height="351" alt="Revenue by Channel" src="https://github.com/user-attachments/assets/a05f4b21-5354-4f77-b1b8-79b4863d769d" />
 
-Users acquired through Google Ads were more likely to complete a purchase and this can be also be seen in **Revenue by Channel** chart where we can see Google Ads generates the highest revenue of $73,862.
+Users acquired through Google Ads were more likely to complete a purchase and this can be also be seen in ***Revenue by Channel*** chart where we can see Google Ads generates the highest revenue of $73,862.
 And Organic has lowest of $65,973.
 Although the conversion rate and revenue of  all channels are close.
 
