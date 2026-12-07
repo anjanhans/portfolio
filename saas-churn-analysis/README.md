@@ -92,7 +92,7 @@ The final datasets "dim_customers" and "fact_revenue" contains 1000 customer rec
 
 MySQL was then used to calculate business metrics and analyse monthly recurring revenue trend, customer acquisition and churn.
 
-Tableau was used to present the results through two dashboards:**SaaS Business Performance** and **Customer Retention & Churn**.
+Tableau was used to present the results through two dashboards: **SaaS Business Performance** and **Customer Retention & Churn**.
 
 ## 4. Executive Summary
 
