@@ -34,16 +34,12 @@ The customer and revenue datasets were used to prepare two tables for analysis:
 
 **1. Customers** contain 1000 customer records with 6 columns:
 
-"customer_id","signup_date","plan_type","monthly_fee","acquisition_cost","churn_date"
-
 <img width="742" height="670" alt="7e271f5b-2007-41d1-ade4-d858dab04e30" src="https://github.com/user-attachments/assets/3d913621-f83c-4d98-9415-93378c42112e" />
 
 
 This dataset provides the customer-level information needed to analyze subscription plans, acquisition costs, and churn.
 
 **2.Revenue** contains 988 billing records with six columns:
-
-"subscription_id","customer_id","month","monthly_fee","revenue_type","amount"
 
 <img width="744" height="670" alt="3932ae0d-2b9c-4fc0-800d-eebcb57d3c1e" src="https://github.com/user-attachments/assets/47fc56ac-15d1-407b-ba0e-7ba34a4f23e6" />
 
@@ -52,7 +48,6 @@ It provides the available monthly billing information and links each billing rec
 
 **3.Subscriptions** contains 988 records with four columns:
 
-"subscription_id","customer_id","month","monthly_fee"
 
 <img width="743" height="491" alt="01443557-3abf-47e2-a83e-21ccf6d39202" src="https://github.com/user-attachments/assets/7142b5b9-aad9-42d6-b8c1-04dbb9175b0b" />
 
