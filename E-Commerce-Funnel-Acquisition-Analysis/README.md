@@ -110,7 +110,7 @@ However, conversion decreased substantially after checkout, with one-third of ch
 <img width="345" height="297" alt="Conversion Rate by Channel" src="https://github.com/user-attachments/assets/445a9716-e254-47d5-8e9e-74b980d9cdae" />
 
 
-Google Ads achieved the highest conversion rate of ~ 10.58% followed by Social Media which is quite similar that is ~ 10.22%, while Organic traffic has the lowest conversion rate of ~ 9.45%.
+Google Ads achieved the highest conversion rate of ~ 10.63% followed by Social Media which is quite similar that is ~ 10.22%, while Organic traffic has the lowest conversion rate of ~ 9.45%.
 
 <img width="273" height="351" alt="Revenue by Channel" src="https://github.com/user-attachments/assets/a05f4b21-5354-4f77-b1b8-79b4863d769d" />
 
