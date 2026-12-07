@@ -146,7 +146,7 @@ The total churned revenue is ₹42,000 calculated by summing the monthly fee of 
 The tenure analysis groups churned customers according to how long they remained subscribed before leaving.This helps identify the lifecycle in which churned customers are concentrated.
 
 Here, if a tenure group contains a noticeable concentration of churned customers, it provides a starting point to investigating customer engagement and whether the product continues to meet customer needs.
-However the number of churned customers in a tenure group does not gives us the probability ti churn.
+However the number of churned customers in a tenure group does not gives us the probability of customer churn.
 
 ### E. Customer Acquisition Cost and Cumulative Subscription Revenue
 
@@ -170,7 +170,7 @@ The tenure analysis shows us how the customer churn is concentrated.The business
 
 ### 3. Monitor Churn by Customer Count and Subscription Value
 
-Tracking churned customers alongside churned MRR would help the business understand both the number of customer leaving and subscription value associated with them
+Tracking churned customers alongside churned MRR would help the business understand both the number of customer leaving and subscription value associated with them.
 
 ### 4. Review Revenue Growth Alongside Customer Growth
 
