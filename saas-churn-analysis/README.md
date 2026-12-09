@@ -173,7 +173,7 @@ MRR growth, new signups, active customers and ARPU should be monitored together.
 
 ### 5. Evaluate Acquisition Cost Before Increasing Spend
 
-The acquisition cost and cumulative subscription revenue comparison can be used to identify plans that require analysis.Before increasing acquisition spending, the business should also consider customer tenure,chuen and other costs to assess whether acquisition efforts generate sustainable value.
+The acquisition cost and cumulative subscription revenue comparison can be used to identify plans that require analysis.Before increasing acquisition spending, the business should also consider customer tenure,churn and other costs to assess whether acquisition efforts generate sustainable value.
 
 ### 6. Collect Data to Understand Churn Reasons
 
