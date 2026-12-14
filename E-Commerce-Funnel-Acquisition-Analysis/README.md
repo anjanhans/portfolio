@@ -49,9 +49,9 @@ Here no significant data quality issues were found and the dataset was mostly cl
 Additional time-based features are created from the “event_time “ 
  column:
 
-	•	Date
-	•	Day
-	•	Hour
+- Date
+- Day
+- Hour
 
 These features were used to analyze customer revenue trends over time and hourly revenue that is which hours customers were more active and generated revenue.
 
@@ -59,8 +59,8 @@ These features were used to analyze customer revenue trends over time and hourly
 
 During analysing the data, it was found that:-
 
-	•	Browse, Add to Cart, Checkout events were associated with bonus_flag = Yes
-	•	Purchase events were associated with bonus_flag = No
+- Browse, Add to Cart, Checkout events were associated with bonus_flag = Yes
+- Purchase events were associated with bonus_flag = No
 
 The variable in column “bonus_flag” was directly linked to funnel stages (events column) rather than customer behaviour, therefore this column was excluded from  analysis.
 
@@ -76,12 +76,12 @@ However, significant numbers of customers dropped-offs occurred during the next 
 
 ### Key Findings 
 
-	•	Overall conversion rate is 10.04%.
-	•	Largest drop-off occurred between Checkout and Purchase.
-	•	Google Ads achieved the highest conversion rate among acquisition channels.
-	•	Desktop and Tablets generated the highest revenue $98471.83 and $94620.13 respectively.Mobile devices has a slightly low revenue ($84231.10) than the other two devices.
-	•	'Electronics’ is the highest revenue generating product ~ $62,938, followed by ‘Fashion’ products which has ~  $58,075.The lowest was ‘Home’ products which has ~ $50,100. However except Electronics which has the highest revenue, the remaining products generated revenue in similar ranges where the differences between the revenues is quite close.
-	•	Revenue remained relatively stable throughout the time period.
+1. Overall conversion rate is 10.04%.
+2. Largest drop-off occurred between Checkout and Purchase.
+3. Google Ads achieved the highest conversion rate among acquisition channels.
+4. Desktop and Tablets generated the highest revenue $98471.83 and $94620.13 respectively.Mobile devices has a slightly low revenue ($84231.10) than the other two devices.
+5. 'Electronics’ is the highest revenue generating product ~ $62,938, followed by ‘Fashion’ products which has ~  $58,075.The lowest was ‘Home’ products which has ~ $50,100. However except Electronics which has the highest revenue, the remaining products generated revenue in similar ranges where the differences between the revenues is quite close.
+6. Revenue remained relatively stable throughout the time period.
 
 ## 5. Insights Deep Dive
 
