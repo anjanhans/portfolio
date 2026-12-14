@@ -33,13 +33,13 @@ Before starting analysis, the dataset was checked before analysis to ensure data
 
 The following data check  were performed:
 
-	•	Reviewed dataset structure and dimension
-	•	Checked data types and fixed data type to correct type
-	•	Checked missing and duplicated values
-	•	Validated categorical values
-	•	Standardised column names by:
-          - Converting all column names to lowercase.
-          - Replacing spaces with underscore(_) for easier referencing in pandas.
+1. Reviewed dataset structure and dimension
+2. Checked data types and fixed data type to correct type
+3. Checked missing and duplicated values
+4. Validated categorical values
+5. Standardised column names by:
+   - Converting all column names to lowercase.
+   - Replacing spaces with underscore(_) for easier referencing in pandas.
 
 Here no significant data quality issues were found and the dataset was mostly clean and ready to use for analysis.
 
