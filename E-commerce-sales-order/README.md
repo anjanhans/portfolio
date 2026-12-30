@@ -12,16 +12,16 @@ The objective is to identify:
 - Operational issues such as return and cancellation rates
 
 The dataset was initially messy and required cleaning. 
-Data preparation and cleaning was done in “Excel” and final dashboard was built using “Tableau”
+Data preparation and cleaning was done in **Excel** and final dashboard was built using **Tableau**
 
 
 ## 2. Data Structure and Overview
 
 ### Dataset Columns
 
-The data has a total of 103 rows and 11 columns.
+The data has a total of **103 rows** and **11 columns**.
 
-Each row represents a single order transaction placed by a customer, including the product,category,quantity,order status,payment method,order value.
+**Each row represents a single order transaction placed by a customer, including the product,category,quantity,order status,payment method,order value**.
 
 
 - RAW DATA COLUMNS AND THEIR DESCRIPTION 
@@ -41,9 +41,9 @@ The raw dataset contained inconsistencies and is cleaned using Excel.For cleanin
 
 IN TABLEAU - Additional fields were prepared to support the assessment such as Cancelled order count,Returned order count,Cancellation rate,Successful delivery rate,Average Order Value(AOV).
 
-Raw dataset :- 103 Rows (Orders) & 11 Columns
+**Raw dataset :- 103 Rows (Orders) & 11 Columns**
 
-Final cleaned dataset size :- 89 Rows (Orders) & 11 Columns
+**Final cleaned dataset size :- 89 Rows (Orders) & 11 Columns**
 
 
 ## 3. Executive Summary
@@ -97,7 +97,7 @@ Order activity follows the same pattern as revenue, with transactions recorded o
 
 <img width="638" height="380" alt="RevQuantitySoldbyCat" src="https://github.com/user-attachments/assets/0d32efcf-60eb-41ce-b5b8-9e5cadec67b3" />
 
-Revenue is concentrated in two categories.Electronics and Books generated $78,497 combined, representing approximately 49.7% of total revenue.This means that performance in these two categories has a significant influence on overall revenue results.
+Revenue is concentrated in two categories.**Electronics and Books generated $78,497 combined, representing approximately 49.7% of total revenue**.This means that performance in these two categories has a significant influence on overall revenue results.
 
 Therefore these categories should be monitored closely when analysing sales performance and volumes.
 
@@ -112,30 +112,30 @@ Product volume is not directly proportional to revenue contribution.Yoga Mat rec
 
 <img width="358" height="310" alt="Top5cust" src="https://github.com/user-attachments/assets/d38b68af-5674-4eb5-8cac-a7a606132e6c" />
 
-The Top 5 customers contributed approximately $41,584,equivalent to approximately 26.3% of total revenue.The highest value customer alone contributed $20,000 easily exceeding the other customers in the ranking.This shows that overall revenue is directly impacted by purchasing activity of high-value customers.
+The **Top 5 customers contributed approximately $41,500,equivalent to approximately 26.3% of total revenue**.The **highest value customer alone contributed $20,000** easily exceeding the other customers in the ranking.This shows that overall revenue is directly impacted by purchasing activity of high-value customers.
 
 ### Revenue & Orders by Payment Method
 
 <img width="466" height="305" alt="RevOrdbyPaymentMethod" src="https://github.com/user-attachments/assets/46898525-d42a-4c14-959b-55935ee26e97" />
 
 
-Cash-on-Delivery(COD) accounted for 30 out of 89 orders, making it the most-used payment method but also the revenue contribution is even higher: $64,758 that is approximately 41% of total revenue.This indicates that COD has higher preference and reliability among customers.
+**Cash-on-Delivery(COD)** accounted for **30 out of 89 orders**, making it the most-used payment method but also the **revenue contribution** is even higher: **$64,758 that is approximately 41% of total revenue**.This indicates that COD has higher preference and reliability among customers.
 
 ### Order Status Distribution
 
 <img width="509" height="348" alt="OrdStatusDist" src="https://github.com/user-attachments/assets/3b8600a0-deae-4f7d-aaba-94f22cb0e9eb" />
 
 
-The order-status distribution shows a significant gap between orders placed and successfully delivered.Only 10 out of 89 orders were recorded were recorded as delivered,while 25 were returned,14 cancelled,20 remained in processing and 20 were shipped.The high number of non-delivered outcomes makes order fulfilment a key area for attention.
+The order-status distribution shows a significant gap between orders placed and successfully delivered.**Only 10 out of 89 orders were recorded were recorded as delivered**,while **25 were returned,14 cancelled,20 remained in processing and 20 were shipped**.The high number of non-delivered outcomes makes order fulfilment a key area for attention.
 
-The data shows the issue but doesn't have sufficient reason on why the orders were returned or cancelled or are in processing.Further investigation using the cancellation reasons, return reason, delivery duration and inventory availability is required to identify the underlying causes.
+**The data shows the issue but doesn't have sufficient reason on why the orders were returned or cancelled or are in processing.Further investigation using the cancellation reasons, return reason, delivery duration and inventory availability is required to identify the underlying causes**.
 
 ### Cancellations & Returns by Category
 
 <img width="438" height="315" alt="ReturnCancelbyCat" src="https://github.com/user-attachments/assets/6be1894e-df4e-499c-9dc8-21b10eb12283" />
 
 
-Returns and Cancellation patterns are not concentrated in the same category.Books recorded the highest number of returns at 10, while Electronics recorded the highest cancellation count at 4.This suggests that the categories that has most returns or cancellations are not necessarily the same categories driving cancellations or returns respectively, therefore these should be investigation as separate operational issue.
+Returns and Cancellation patterns are not concentrated in the same category.**Books recorded the highest number of returns at 10**, while **Electronics recorded the highest cancellation count at 4**.This suggests that the categories that has most returns or cancellations are not necessarily the same categories driving cancellations or returns respectively, therefore these should be investigation as separate operational issue.
 
 ### Payment Method by Order Status
 
