@@ -157,11 +157,11 @@ Other necessary details are required for a proper evaluation.
 
 ### 1. Investigate higher churn rate in Basic plan
 
-Basic recorded the highest churn rate approximately 17.7% as compared to Enterprise with 17.3% and 15.5% for Pro.Investigating whether customers with Basic plan face challenges regarding pricing, product features,onboarding or customer support.These factors should be checked with additional customer information before making changes or improvement of the plan.
+Basic recorded the highest churn rate approximately 17.7% as compared to Enterprise with 17.3% and 15.5% for Pro. Investigating whether customers with Basic plan face challenges regarding pricing, product features, onboarding or customer support. These factors should be checked with additional customer information before making changes or improvement of the plan.
 
 ### 2. Strengthen Retention Across the Customer Lifecycle
 
-The tenure analysis shows us how the customer churn is concentrated.The business should review onboarding and experience during the early customer lifecycle.Targeted follow ups could be used for customers who show signs of disengagement.
+The tenure analysis shows us how the customer churn is concentrated. The business should review onboarding and experience during the early customer lifecycle. Targeted follow ups could be used for customers who show signs of disengagement.
 
 ### 3. Monitor Churn by Customer Count and Subscription Value
 
@@ -169,15 +169,15 @@ Tracking churned customers alongside churned MRR would help the business underst
 
 ### 4. Review Revenue Growth Alongside Customer Growth
 
-MRR growth, new signups, active customers and ARPU should be monitored together.If signups increases without a improvement in MRR,the business should investigate customer churn and subscription plan of the customers.This would help explain changes in recurring revenue rather than relying on acquisition cost alone.
+MRR growth, new signups, active customers and ARPU should be monitored together. If signups increases without an improvement in MRR, the business should investigate customer churn and subscription plan of the customers. This would help explain changes in recurring revenue rather than relying on acquisition cost alone.
 
 ### 5. Evaluate Acquisition Cost Before Increasing Spend
 
-The acquisition cost and cumulative subscription revenue comparison can be used to identify plans that require analysis.Before increasing acquisition spending, the business should also consider customer tenure,churn and other costs to assess whether acquisition efforts generate sustainable value.
+The acquisition cost and cumulative subscription revenue comparison can be used to identify plans that require analysis. Before increasing acquisition spending, the business should also consider customer tenure, churn and other costs to assess whether acquisition efforts generate sustainable value.
 
 ### 6. Collect Data to Understand Churn Reasons
 
-The churn datasets provide information about customer plans, tenure,subscription fees and churn timing but they do not establish why customers leave.Adding churn reasons, product usage, customer feedback and support interactions would help business investigate the cause of churn and making retention strategies.
+The churn datasets provide information about customer plans, tenure, subscription fees and churn timing but they do not establish why customers leave. Adding churn reasons, product usage, customer feedback and support interactions would help business investigate the cause of churn and making retention strategies.
 
 ## 7. Data Source
 
