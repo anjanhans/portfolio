@@ -80,7 +80,7 @@ However, significant numbers of customers dropped-offs occurred during the next 
 2. Largest drop-off occurred between Checkout and Purchase.
 3. Google Ads achieved the highest conversion rate among acquisition channels.
 4. Desktop and Tablets generated the highest revenue $98471.83 and $94620.13 respectively.Mobile devices has a slightly low revenue ($84231.10) than the other two devices.
-5. 'Electronics’ is the highest revenue generating product ~ $62,938, followed by ‘Fashion’ products which has ~  $58,075.The lowest was ‘Home’ products which has ~ $50,100. However except Electronics which has the highest revenue, the remaining products generated revenue in similar ranges where the differences between the revenues is quite close.
+5. 'Electronics’ is the highest revenue generating product ~ $62,938, followed by ‘Fashion’ products which has ~  $58,075. The lowest was ‘Home’ products which has ~ $50,100. However except Electronics which has the highest revenue, the remaining products generated revenue in similar ranges where the differences between the revenues is quite close.
 6. Revenue remained relatively stable throughout the time period.
 
 ## 5. Insights Deep Dive
@@ -92,7 +92,7 @@ However, significant numbers of customers dropped-offs occurred during the next 
 
 
 
-Customer engagement  is strong during the initial stages of the funnel with 10,000 unique users, with a majority  of users progressing from Browse to Add to Cart ~ 6,949.
+Customer engagement  is strong during the initial stages of the funnel with 10,000 unique users, with a majority of users progressing from Browse to Add to Cart ~ 6,949.
 Browse to cart rate: 69.49 %
 
 The largest loss of users occurs between between Checkout and Purchase where only 1004 users are completing a Purchase.
@@ -114,8 +114,8 @@ Google Ads achieved the highest conversion rate of ~ 10.63% followed by Social M
 
 <img width="273" height="351" alt="Revenue by Channel" src="https://github.com/user-attachments/assets/a05f4b21-5354-4f77-b1b8-79b4863d769d" />
 
-Users acquired through Google Ads were more likely to complete a purchase and this can be also be seen in ***Revenue by Channel*** chart where we can see Google Ads generates the highest revenue of $73,862.
-And Organic has lowest of $65,973.
+Users acquired through Google Ads were more likely to complete a purchase and this can be also be seen in ***Revenue by Channel*** chart where we can see **Google Ads generates the highest revenue of $73,862**.
+And **Organic has lowest of $65,973**.
 Although the conversion rate and revenue of  all channels are close.
 
 
@@ -125,12 +125,12 @@ Although the conversion rate and revenue of  all channels are close.
 
 
 
-Desktop and Tablet tops the Conversion Rate with ~ 10%, even though Mobile has nearly the same Conversion Rate ~ 9.47%.
+**Desktop** and **Tablet tops** the Conversion Rate with ~ **10%**, even though Mobile has nearly the same Conversion Rate ~ 9.47%.
 
 <img width="279" height="216" alt="revenue" src="https://github.com/user-attachments/assets/cd58cb28-d3f2-410f-87f9-a7ecb429f97d" />
 
 
-Also the revenue from users who used Desktop for shopping contributed to highest revenue of $98,471.83.
+Also the **revenue** from users who used **Desktop** for shopping contributed to **highest revenue of $98,471.83**.
 
 ### Conversion and Revenue by Products
 
@@ -168,7 +168,7 @@ Google Ads achieved highest conversion rate among all channels.
 Here the gap between channels is not large, analysing what and why Google Ads have stronger performance can help making a strategy
 Which we can implement in other channels to improve and optimise performance.
 
-### (C) Investigating mobile  user performance
+### (C) Investigating Mobile User Performance
 
 Mobile users generated lower revenue.
 Therefore, further analysis of events of mobile devices could help identify whether there are usage or behaviour factors affecting conversion performance.
@@ -181,7 +181,7 @@ Demand patterns within these categories may help planning of future marketing an
 ### (E) Analyse Customer Behaviour Around Revenue Spikes
 
 Revenue remained stable throughout, with visible peaks during late December and early January.
-Examine which  channels,devices and products categories contributed most during the revenue peaks in late December and early January.
+Examine which channels, devices and products categories contributed most during the revenue peaks in late December and early January.
 
 ## 6. Data Source
 
